@@ -5,4 +5,6 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(01_12_20 main.cpp
         DList.cpp
-        DList.h)
+        DList.h
+        Taxi.cpp
+        Taxi.h)
